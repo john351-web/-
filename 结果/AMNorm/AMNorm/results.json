@@ -1,0 +1,244 @@
+{
+    "backgammon": {
+        "algorithm_result": {
+            "channels": 3, 
+            "height": 512, 
+            "raw": "stratified/backgammon_dispmap.pfm", 
+            "thumb": "stratified/backgammon_dispmap.png", 
+            "width": 512
+        }, 
+        "scores": {
+            "backgammon_fattening_0070": {
+                "value": 13.38793626614615, 
+                "visualization": {
+                    "thumb": "stratified/backgammon_backgammon_fattening_0070.png"
+                }
+            }, 
+            "backgammon_thinning_0070": {
+                "value": 0.8799638513427724, 
+                "visualization": {
+                    "thumb": "stratified/backgammon_backgammon_thinning_0070.png"
+                }
+            }, 
+            "badpix_0010": {
+                "value": 43.599421497563746, 
+                "visualization": {
+                    "thumb": "stratified/backgammon_badpix_0010.png"
+                }
+            }, 
+            "badpix_0030": {
+                "value": 13.353872178509324, 
+                "visualization": {
+                    "thumb": "stratified/backgammon_badpix_0030.png"
+                }
+            }, 
+            "badpix_0070": {
+                "value": 6.9126564625264715, 
+                "visualization": {
+                    "thumb": "stratified/backgammon_badpix_0070.png"
+                }
+            }, 
+            "mse_100": {
+                "value": 12.286999821662903, 
+                "visualization": {
+                    "thumb": "stratified/backgammon_mse_100.png"
+                }
+            }, 
+            "q_25_100": {
+                "value": 0.3629574477672577, 
+                "visualization": {
+                    "thumb": "stratified/backgammon_q_25_100.png"
+                }
+            }, 
+            "runtime": {
+                "value": 480.6738
+            }, 
+            "runtime_log": {
+                "value": 2.681850450762881
+            }
+        }
+    }, 
+    "dots": {
+        "algorithm_result": {
+            "channels": 3, 
+            "height": 512, 
+            "raw": "stratified/dots_dispmap.pfm", 
+            "thumb": "stratified/dots_dispmap.png", 
+            "width": 512
+        }, 
+        "scores": {
+            "background_mse_100": {
+                "value": 0.36527495831251144, 
+                "visualization": {
+                    "thumb": "stratified/dots_background_mse_100.png"
+                }
+            }, 
+            "badpix_0010": {
+                "value": 21.65790447822868, 
+                "visualization": {
+                    "thumb": "stratified/dots_badpix_0010.png"
+                }
+            }, 
+            "badpix_0030": {
+                "value": 18.427596804462734, 
+                "visualization": {
+                    "thumb": "stratified/dots_badpix_0030.png"
+                }
+            }, 
+            "badpix_0070": {
+                "value": 18.427596804462734, 
+                "visualization": {
+                    "thumb": "stratified/dots_badpix_0070.png"
+                }
+            }, 
+            "missed_dots_50_0400": {
+                "value": 50.833333333333336, 
+                "visualization": {
+                    "thumb": "stratified/dots_missed_dots_50_0400.png"
+                }
+            }, 
+            "mse_100": {
+                "value": 2.936405874788761, 
+                "visualization": {
+                    "thumb": "stratified/dots_mse_100.png"
+                }
+            }, 
+            "q_25_100": {
+                "value": 0.0032126903533935547, 
+                "visualization": {
+                    "thumb": "stratified/dots_q_25_100.png"
+                }
+            }, 
+            "runtime": {
+                "value": 520.5645
+            }, 
+            "runtime_log": {
+                "value": 2.7164745479841392
+            }
+        }
+    }, 
+    "pyramids": {
+        "algorithm_result": {
+            "channels": 3, 
+            "height": 512, 
+            "raw": "stratified/pyramids_dispmap.pfm", 
+            "thumb": "stratified/pyramids_dispmap.png", 
+            "width": 512
+        }, 
+        "scores": {
+            "badpix_0010": {
+                "value": 32.48523613574147, 
+                "visualization": {
+                    "thumb": "stratified/pyramids_badpix_0010.png"
+                }
+            }, 
+            "badpix_0030": {
+                "value": 5.642550920266524, 
+                "visualization": {
+                    "thumb": "stratified/pyramids_badpix_0030.png"
+                }
+            }, 
+            "badpix_0070": {
+                "value": 0.4485115614400578, 
+                "visualization": {
+                    "thumb": "stratified/pyramids_badpix_0070.png"
+                }
+            }, 
+            "bumpiness_parallel_100_0050": {
+                "value": 0.6446137855294058, 
+                "visualization": {
+                    "thumb": "stratified/pyramids_bumpiness_parallel_100_0050.png"
+                }
+            }, 
+            "bumpiness_slanted_100_0050": {
+                "value": 2.168052748939564, 
+                "visualization": {
+                    "thumb": "stratified/pyramids_bumpiness_slanted_100_0050.png"
+                }
+            }, 
+            "mse_100": {
+                "value": 0.023031340970192105, 
+                "visualization": {
+                    "thumb": "stratified/pyramids_mse_100.png"
+                }
+            }, 
+            "q_25_100": {
+                "value": 0.18376410007476807, 
+                "visualization": {
+                    "thumb": "stratified/pyramids_q_25_100.png"
+                }
+            }, 
+            "runtime": {
+                "value": 580.3995
+            }, 
+            "runtime_log": {
+                "value": 2.7637270296317658
+            }
+        }
+    }, 
+    "stripes": {
+        "algorithm_result": {
+            "channels": 3, 
+            "height": 512, 
+            "raw": "stratified/stripes_dispmap.pfm", 
+            "thumb": "stratified/stripes_dispmap.png", 
+            "width": 512
+        }, 
+        "scores": {
+            "badpix_0010": {
+                "value": 13.498592482911796, 
+                "visualization": {
+                    "thumb": "stratified/stripes_badpix_0010.png"
+                }
+            }, 
+            "badpix_0030": {
+                "value": 7.966378850226408, 
+                "visualization": {
+                    "thumb": "stratified/stripes_badpix_0030.png"
+                }
+            }, 
+            "badpix_0070": {
+                "value": 5.834537111964326, 
+                "visualization": {
+                    "thumb": "stratified/stripes_badpix_0070.png"
+                }
+            }, 
+            "bright_stripes_0070": {
+                "value": 4.381751562358682, 
+                "visualization": {
+                    "thumb": "stratified/stripes_bright_stripes_0070.png"
+                }
+            }, 
+            "dark_stripes_0070": {
+                "value": 10.541036156347491, 
+                "visualization": {
+                    "thumb": "stratified/stripes_dark_stripes_0070.png"
+                }
+            }, 
+            "low_texture_0070": {
+                "value": 0.11590019254516618, 
+                "visualization": {
+                    "thumb": "stratified/stripes_low_texture_0070.png"
+                }
+            }, 
+            "mse_100": {
+                "value": 2.1280376240611076, 
+                "visualization": {
+                    "thumb": "stratified/stripes_mse_100.png"
+                }
+            }, 
+            "q_25_100": {
+                "value": 0.7003411650657654, 
+                "visualization": {
+                    "thumb": "stratified/stripes_q_25_100.png"
+                }
+            }, 
+            "runtime": {
+                "value": 181.4995
+            }, 
+            "runtime_log": {
+                "value": 2.258875432966952
+            }
+        }
+    }
+}

@@ -1,0 +1,9 @@
+dataset:
+  vis:
+  - name: hypersim
+    disp_name: HCItraindata
+    dir: HCItraining.tar
+    filenames: traindata/vispath.txt
+    # resize_to_hw:
+    # - 480
+    # - 640

@@ -1,0 +1,2 @@
+只有CostV(it,:,:)  = imfilter(sum(normpdf(Xout,0,sigma),3),H);
+没有Disparity          = medfilt2(d_(squeeze(index)),[3,3]);  

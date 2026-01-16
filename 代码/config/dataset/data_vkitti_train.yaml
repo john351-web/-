@@ -1,0 +1,6 @@
+name: vkitti
+disp_name: vkitti
+dir: vkitti/vkitti.tar
+filenames: vkitti/vkitti.txt
+kitti_bm_crop: true
+valid_mask_crop: null  # no valid_mask_crop for training

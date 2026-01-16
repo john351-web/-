@@ -1,0 +1,6 @@
+name: vkitti
+disp_name: vkitti_val
+dir: vkitti_val.tar
+filenames: vkitti/vkitti_val.txt
+kitti_bm_crop: true
+valid_mask_crop: eigen
